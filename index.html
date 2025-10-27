@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Form</title>
+    <link rel="stylesheet" href="./login.css" />
+  </head>
+  <body>
+    <div class="form-container">
+      <form class="login-form">
+        <div class="login-container">
+          <h1>Connect</h1>
+          <h2>Login</h2>
+        </div>
+        <div class="input-container">
+          <div class="input-group">
+            <label for="fullname">Full Name</label>
+            <input
+              type="text"
+              id="fullname"
+              placeholder="Full name"
+              name="fullname"
+              class="fullname"
+              required
+            />
+          </div>
+          <div class="input-group">
+            <label for="email">Email</label>
+            <input
+              type="email"
+              id="email"
+              placeholder="email address"
+              class="email"
+              required
+            />
+          </div>
+          <div class="input-group">
+            <label for="password">Password</label>
+            <input type="password" id="password" class="password" required />
+          </div>
+        </div>
+
+        <button type="submit" class="submit-btn">Log In</button>
+        <p class="switch-form">Don't have an account?<a href="#">Sign Up</a></p>
+      </form>
+    </div>
+
+    <div class="dashboard">
+      <div class="menu-bars">
+        <div class="cart">
+          <a href="cart.html">CART</a>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
